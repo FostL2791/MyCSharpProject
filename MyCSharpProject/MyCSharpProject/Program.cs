@@ -10,6 +10,7 @@ namespace MyCSharpProject
     {
         static void Main(string[] args)
         {
+            Console.WriteLine("Welcome to MyCSharpProject!");
         }
     }
 }
